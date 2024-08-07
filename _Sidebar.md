@@ -2,6 +2,6 @@
 * [Wiki](wiki)
 * [[Sobre el equipo|wiki]]
 * [[Integrantes|wiki#integrantes]]
-* [[Metodología de trabajo|wiki#metodologia-de-trabajo]]
-* [[Estrategias de git|wiki#estrategia-de-git]]
-* [[Reglas de funcionamiento|wiki#reglas-de-funcionamiento]]
+* [[Metodología de trabajo|#metodologia-de-trabajo]]
+* [[Estrategias de git|#estrategia-de-git]]
+* [[Reglas de funcionamiento|#reglas-de-funcionamiento]]
