@@ -16,12 +16,24 @@
 | Andres Soler   | a.solerf@uniandes.edu.co     | | |
 
 
-## Metodologia de trabajo
+## Metodología de trabajo
 Scrum
 
 ## Estrategia de git
 Git flow
 ![355229748-00efaca3-d8df-457d-ba20-c3a7f1801d08](https://github.com/user-attachments/assets/78a0c59b-4e54-4f50-b43e-6994adfe977c)
+
+## Acuerdos
+Acción | Quién | Cuándo | Dónde
+-- | -- | -- | --
+Actualización de repositorio| Todos los integrantes del equipo.  | Cada que un integrante haga un commit válido en el repositorio. Esto con el fin de asegurarnos de tener la última copia funcional del sistema | Cada integrante en su máquina de trabajo
+Creación de rama "**feature**" | Cada integrante del equipo que se encargue de desarrollar una nueva funcionalidad del sistema| Cuando se inicie el desarrollo de la funcionalidad, la persona a cargo creará la rama y se encargará de su integración a **develop** | Se creará primero en el repositorio local ( a partir de la rama "develop") y esta luego se integrará al repositorio remoto (develop).
+Integrar rama "**feature**" en la rama "**develop**" | El desarrollador que creó la rama. | Fusiona los cambios al repositorio remoto (develop). | Desde el repositorio local, se realiza un commit con la palabra "(pr_to_dev)" indicando que el último cambio en la rama ya está listo y que se puede mergear a develop. Esto lo toma el pipeline como un señal para disparar la acción de hacer las pruebas unitarias pertinentes y mezclar a la rama develop sólo si el resultado de las pruebas es exitoso.
+Mensajes de "**commit**" | Todos los integrantes que hagan cambios en el repositorio| Cuando se haga algún cambio en el código fuente o funcionalidad de sistema, el mensaje de commit debe llevar en su inicio el número de la historia de la siguiente manera: "`HUXXX: `". Esto con el fin de tener trazabilidad de los cambios realizados. | Al momento de hacer "commit" sobre la rama que se esté trabajando
+Crear rama "**hotfix**" para corrección de errores | Desarrollador que estuvo relacionado con la funcionalidad | Tan pronto se detecte el error, se creará un ticket marcado como "bug" y se asignará el responsable. | Se realiza el cambio en el repositorio local 
+Integrar correcciones derivadas de "**hotfix**" | El desarrollador encargado de realizar los cambios. | Fusiona los cambios y correcciones en la rama principal, después de que estos hayan sido aprobados por el equipo. | Desde el repositorio local se realiza el cambio dirigido a "main" y "develop".
+Creación de rama "**release**" | Todo el equipo | Cuando se determine que todas las funcionalidades están listas (incluidas las pruebas) al finalizar la semana. | Esta rama se mezclará con "main" para realizar su cambio de versión y liberación. Los cambios que se efectúen en esta rama también serán replicadas a la rama "develop". <br/><br/>Desde el repositorio local, se realiza un commit con la combinación de palabras "[release][major/minor/patch]" indicando que el último cambio en la rama ya está listo y que se puede "mergear" a develop y realizar el release de acuerdo a la versión que se desee liberar (major ó minor ó patch) de acuerdo al sistema de versionamiento semántico propuesto. 
+Creación de tags de versión | Sistema (Pipeline release) | Cuando se dispare el pipeline que crea la rama release | Quedará guardado en el sistema de tags del repositorio.
 
 ## Reglas de funcionamiento
 | Regla | Categoría | Descripción |
