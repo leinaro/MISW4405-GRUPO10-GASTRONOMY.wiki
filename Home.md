@@ -1,10 +1,10 @@
 # MISW4405-GRUPO10-GASTRONOMY wiki!
 
 ## Sobre el equipo
-
 | Nombre | Horario de reuniones                                                 |
 | ------ | -------------------------------------------------------------------- |
-| | lunes 10:30 PM UTC-5,  sabado 9 AM UTC-5 |
+|        | Lunes 10:30 PM UTC-5 |
+|        | Sábado 9:00 AM UTC-5 |
 
 
 ## Integrantes
@@ -17,19 +17,16 @@
 
 
 ## Metodologia de trabajo
-
 Scrum
 
 ## Estrategia de git
-
 Git flow
+![355229748-00efaca3-d8df-457d-ba20-c3a7f1801d08](https://github.com/user-attachments/assets/78a0c59b-4e54-4f50-b43e-6994adfe977c)
 
 ## Reglas de funcionamiento
-
-
 | Regla | Categoría | Descripción |
 | ------------------------ | --------- | ----------- |
-| R1 Comunicación efectiva | Comunicación | Mantenerse en contacto a través del grupo de Slack, estar atento a los mensajes de los compañeros y reponder tan pronto sea posible |
+| R1 Comunicación efectiva | Comunicación | Mantenerse en contacto a través del grupo de Slack, estar atento a los mensajes de los compañeros y responder tan pronto sea posible |
 | R2 Mantener la comunicación respetuosa  | Comunicación | El respeto es fundamental.            |
 | R3 Resolver problemas de manera proactiva    | Comunicación | Abordar los problemas de manera proactiva antes de que se conviertan en grandes obstáculos para el equipo.            |
 | R4 Ser responsable | Compromiso | Asumir la responsabilidad de las tareas y responsabilidades asignadas y cumplir con los plazos establecidos |
