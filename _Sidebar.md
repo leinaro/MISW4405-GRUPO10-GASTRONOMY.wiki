@@ -1,5 +1,6 @@
 ## MISW4405-GRUPO10-GASTRONOMY wiki!
-* [[Sobre el equipo|wiki#sobre-el-equipo]]
+* [Wiki](wiki)
+* [[Sobre el equipo|wiki]]
 * [[Integrantes|wiki#integrantes]]
 * [[Metodología de trabajo|wiki#metodologia-de-trabajo]]
 * [[Estrategias de git|wiki#estrategia-de-git]]
