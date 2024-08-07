@@ -8,8 +8,8 @@
 
 
 ## Integrantes
-| Nombre  | Correo                | Usuario github      | ¿Es líder? |
-|---------|-----------------------|————————————————————-|———————————-|
+| Nombre  | Correo                | Usuario github              | ¿Es líder?         |
+|---------|-----------------------| --------------------------- | ------------------ |
 | David Guerrero    | df.guerrerov1@uniandes.edu.co      | | |
 | Ines Rojas   | ia.rojas2@uniandes.edu.co    | | |
 | Dario Rios | jd.rios2@uniandes.edu.co    || |
