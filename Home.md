@@ -29,7 +29,7 @@ Git flow
 
 | Regla | Categoría | Descripción |
 | ------------------------ | --------- | ----------- |
-| R1 Comunicación efectiva | Comunicación | Mantenerse en contacto a travez del grupo de slack, estar atento a los mensajes de los compañeros y reponder tan pronto sea posible |
+| R1 Comunicación efectiva | Comunicación | Mantenerse en contacto a través del grupo de Slack, estar atento a los mensajes de los compañeros y reponder tan pronto sea posible |
 | R2 Mantener la comunicación respetuosa  | Comunicación | El respeto es fundamental.            |
 | R3 Resolver problemas de manera proactiva    | Comunicación | Abordar los problemas de manera proactiva antes de que se conviertan en grandes obstáculos para el equipo.            |
 | R4 Ser responsable | Compromiso | Asumir la responsabilidad de las tareas y responsabilidades asignadas y cumplir con los plazos establecidos |
@@ -42,4 +42,4 @@ Git flow
 | R11 Apoyar y respetar a los demás   | Colaboración | Respetar las ideas, habilidades y opiniones de los demás miembros del equipo y ofrecer apoyo cuando sea necesario. |
 | R12 Asignar tareas de manera justa | Colaboración | Asignar tareas y responsabilidades de manera justa y equitativa, asegurándose de que todos los miembros del equipo tengan la oportunidad de contribuir. |
 | R13 Crear pull request | Colaboración | Se deben asignar también revisores a las tareas, la tarea se debe completar con el tiempo suficiente para permitir la revisión y mejora de la tarea. |
-| R14 Fechas de entrega| Colaboración | EL 40% de la tareas asignadas deben estar completas para el miercoles de cada semana | 
+| R14 Fechas de entrega| Colaboración | EL 40% de la tareas asignadas deben estar completas para el miércoles de cada semana | 
