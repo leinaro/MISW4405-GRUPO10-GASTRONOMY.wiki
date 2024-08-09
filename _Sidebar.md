@@ -2,9 +2,9 @@
 ## 1. Equipo de desarrollo
 * [Sobre el equipo](home#sobre-el-equipo)
 * [Integrantes](home#integrantes)
-* [Metodología de trabajo](#metodología-de-trabajo)
-* [Estrategias de git](#estrategia-de-git)
-* [Reglas de funcionamiento](#reglas-de-funcionamiento)
+* [Metodología de trabajo](home#metodología-de-trabajo)
+* [Estrategias de git](home#estrategia-de-git)
+* [Reglas de funcionamiento](home#reglas-de-funcionamiento)
 
 ### 2. Generalidades del proyecto
 * [[Enunciado del proyecto|Enunciado-del-proyecto]]
