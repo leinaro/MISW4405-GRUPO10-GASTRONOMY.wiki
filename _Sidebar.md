@@ -1,5 +1,6 @@
 ## MISW4405-GRUPO10-GASTRONOMY wiki!
 ## 1. Equipo de desarrollo
+[wiki](wiki)
 * [Sobre el equipo](#sobre-el-equipo)
 * [Integrantes](#integrantes)
 * [Metodología de trabajo](#metodología-de-trabajo)
